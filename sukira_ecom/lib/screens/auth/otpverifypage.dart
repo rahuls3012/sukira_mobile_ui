@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:pin_code_fields/pin_code_fields.dart';
+import 'package:sukira_ecom/screens/homepage.dart';
 
 class Otpverifypage extends StatefulWidget {
   const Otpverifypage({super.key});
@@ -162,7 +163,9 @@ class _OtpverifypageState extends State<Otpverifypage> {
                         height: 58,
 
                         child: ElevatedButton(
-                          onPressed: () {},
+                          onPressed: () {
+                            Navigator.push(context, MaterialPageRoute(builder: (context)=>MyHomePage(title: 'home')));
+                          },
 
                           style: ElevatedButton.styleFrom(
                             backgroundColor: Colors.black,

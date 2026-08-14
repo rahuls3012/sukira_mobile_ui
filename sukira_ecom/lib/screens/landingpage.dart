@@ -22,7 +22,7 @@ class Landingpage extends StatelessWidget {
                 minWidth: double.infinity,
                 onPressed: (){
               
-              Navigator.push(context, MaterialPageRoute(builder: (context)=> CustomBottomNav()));
+              Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (context)=> CustomBottomNav(),),(route)=>false);
               },
               color: Colors.black,
               child: Text("Get Started",style: TextStyle(color: Colors.white,fontFamily: 'poppins',fontWeight: FontWeight.w600),),
